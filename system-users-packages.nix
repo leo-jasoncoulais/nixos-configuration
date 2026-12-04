@@ -36,7 +36,6 @@
       jdk
       tree
       git
-      realvnc-vnc-viewer
       nmap
       gobuster
       wordlists
