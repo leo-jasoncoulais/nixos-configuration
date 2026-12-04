@@ -17,7 +17,7 @@
   users.users.nit = {
     isNormalUser = true;
     description = "Nit";
-    extraGroups = [ "wheel" "libvirtd" "docker" "nixos-conf" ];
+    extraGroups = [ "wheel" "libvirtd" "docker" "nixos-conf" "adbusers" ];
     shell = pkgs.bash;
     home = "/home/nit";
     packages = with pkgs; [
