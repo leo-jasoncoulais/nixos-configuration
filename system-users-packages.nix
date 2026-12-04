@@ -21,6 +21,8 @@
     shell = pkgs.bash;
     home = "/home/nit";
     packages = with pkgs; [
+      android-tools
+      vim
       fastfetch
       brave
       discord
