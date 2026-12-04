@@ -20,9 +20,7 @@
         ./kde.nix
         ./boot-configuration.nix
         ./system-users-packages.nix
-	./wireguard.nix
-	./android.nix
-	./postgres.nix
+		./wireguard.nix
         inputs.agenix.nixosModules.default
       ];
 
